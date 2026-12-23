@@ -44,3 +44,18 @@
 .rights-note{text-align:center;font:12px/1.5 system-ui,sans-serif!important;opacity:.72;margin:22px 0 8px!important;letter-spacing:.25px}
 @media(max-width:900px){.hero.hero-cover .hero-content{width:85%}.entry-grid{gap:10px}.entry-card{padding:18px}}
 @media(max-width:640px){.mobile-brand{display:flex;gap:8px;align-items:center;line-height:1.1}.mobile-brand img{flex:none;object-fit:contain}.hero.hero-cover{min-height:570px;align-items:flex-end}.hero.hero-cover::before{background-position:66% top;background-size:auto 78%}.hero.hero-cover::after{background:linear-gradient(0deg,#151314 2%,#151314ed 30%,#171411a3 52%,#1714110b 100%)}.hero.hero-cover .hero-content{width:100%;padding:110px 22px 24px}.hero-logo{width:178px;max-height:80px;margin-bottom:16px}.hero.hero-cover h1{font-size:clamp(36px,10vw,50px);letter-spacing:-.4px;margin:9px 0 14px}.entry-grid{grid-template-columns:1fr;gap:10px}.entry-card{padding:16px 18px}.entry-card h3{font-size:22px}.entry-card p{font-size:14px}}
+
+/* Latest publication notices, text only. */
+.updates-section{margin-top:30px;margin-bottom:32px}
+.update-list{border:1px solid var(--line);border-radius:16px;background:#1f1b18;overflow:hidden}
+.update-row{display:grid;grid-template-columns:42px minmax(0,1fr) max-content max-content;gap:14px;align-items:center;padding:17px 20px;min-height:76px;color:var(--text);transition:background .15s}
+.update-row+.update-row{border-top:1px solid var(--line)}
+.update-row:hover,.update-row:focus-visible{background:#332820;outline-offset:-3px}
+.update-icon{display:grid;place-items:center;background:#35271f;color:#e3b58a;border:1px solid #5f4230;border-radius:12px;width:42px;height:42px;font-size:23px}
+.update-copy{min-width:0;display:grid;gap:4px}
+.update-copy strong{font-size:16px;line-height:1.35;font-weight:600;overflow-wrap:anywhere}
+.update-kind{font-size:13px;font-weight:600;color:#d9a573;letter-spacing:.3px}
+.update-row time{color:var(--muted);font-size:13px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.update-open{font-size:13px;color:#e7bc94;font-weight:600}
+.update-empty{padding:18px}
+@media(max-width:640px){.updates-section{margin-top:25px;margin-bottom:86px}.update-row{grid-template-columns:36px minmax(0,1fr) auto;gap:10px;padding:14px 12px}.update-icon{width:36px;height:36px;font-size:20px}.update-copy strong{font-size:15px}.update-row time{font-size:12px}.update-open{display:none}.updates-section .section-title{align-items:flex-start}}

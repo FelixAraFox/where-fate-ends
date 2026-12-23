@@ -59,3 +59,16 @@
 .update-open{font-size:13px;color:#e7bc94;font-weight:600}
 .update-empty{padding:18px}
 @media(max-width:640px){.updates-section{margin-top:25px;margin-bottom:86px}.update-row{grid-template-columns:36px minmax(0,1fr) auto;gap:10px;padding:14px 12px}.update-icon{width:36px;height:36px;font-size:20px}.update-copy strong{font-size:15px}.update-row time{font-size:12px}.update-open{display:none}.updates-section .section-title{align-items:flex-start}}
+
+/* Optional chapter index, closed initially. */
+.reader-contents{border:1px solid var(--line);border-radius:14px;background:#1f1b18;margin:0 0 22px;overflow:hidden}
+.reader-contents summary,.arc-group summary{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:17px 19px;cursor:pointer;list-style:none}
+.reader-contents summary::-webkit-details-marker,.arc-group summary::-webkit-details-marker{display:none}
+.reader-contents>summary{font-size:17px;font-weight:600;color:#f2e7d9}
+.reader-contents summary::before{content:"＋";color:#d39a67;font-weight:500;margin-right:8px;flex-shrink:0}
+.reader-contents[open]>summary::before,.arc-group[open]>summary::before{content:"−"}
+.reader-contents summary>span:first-child,.arc-group summary>strong{flex:1}
+.contents-hint{color:#d39a67;font-size:13px;font-weight:400}.reader-contents[open] .contents-hint{display:none}
+.reader-contents .contents-inner{padding:0 15px 15px}
+.arc-group{border-top:1px solid var(--line)}.arc-group summary{padding:15px 8px;font-size:15px}
+.arc-chapters{display:grid;gap:6px;padding:0 9px 10px}.arc-chapters a{padding:10px 12px;border:1px solid #48392e;border-radius:8px;background:#241d19;color:var(--text);font-size:15px;line-height:1.35}.arc-chapters a:hover{border-color:#b47c50;background:#30251e}

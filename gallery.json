@@ -3,24 +3,28 @@
     "src": "assets/sebastian.webp",
     "title": "Себастьян",
     "caption": "Авторская иллюстрация · Персонаж",
-    "group": "characters"
+    "group": "characters",
+    "key": "sebastian"
   },
   {
     "src": "assets/felix.webp",
     "title": "Феликс Гримтэйл",
     "caption": "Авторская иллюстрация · Персонаж",
-    "group": "characters"
+    "group": "characters",
+    "key": "felix"
   },
   {
     "src": "assets/evi.webp",
     "title": "Эвелина Вейр",
     "caption": "Авторская иллюстрация · Персонаж",
-    "group": "characters"
+    "group": "characters",
+    "key": "evi"
   },
   {
     "src": "assets/kael.webp",
     "title": "Каэль Арквуд",
     "caption": "Авторская иллюстрация · Персонаж",
-    "group": "characters"
+    "group": "characters",
+    "key": "kael"
   }
 ]

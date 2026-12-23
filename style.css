@@ -72,3 +72,9 @@
 .reader-contents .contents-inner{padding:0 15px 15px}
 .arc-group{border-top:1px solid var(--line)}.arc-group summary{padding:15px 8px;font-size:15px}
 .arc-chapters{display:grid;gap:6px;padding:0 9px 10px}.arc-chapters a{padding:10px 12px;border:1px solid #48392e;border-radius:8px;background:#241d19;color:var(--text);font-size:15px;line-height:1.35}.arc-chapters a:hover{border-color:#b47c50;background:#30251e}
+
+/* Character collections keep the primary portrait, with alternate approved outfits in a dedicated view. */
+a.gallery-item{display:block;color:var(--text);text-decoration:none}.outfit-link{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:12px;padding-top:10px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+.outfit-link span{font-weight:600;color:#e3b58a;font-size:12px}
+.back-gallery{margin:0 0 16px}.outfit-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:780px}.outfit-grid .card h3{line-height:1.3}
+@media(max-width:640px){.outfit-grid{grid-template-columns:1fr;max-width:420px}.outfit-link{flex-wrap:wrap}}

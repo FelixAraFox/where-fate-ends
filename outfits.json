@@ -1,0 +1,26 @@
+{
+  "kael": [
+    {
+      "label": "Рейдовый образ",
+      "src": "assets/kael-raid.webp"
+    }
+  ],
+  "felix": [
+    {
+      "label": "Рейдовый образ",
+      "src": "assets/felix-raid.webp"
+    }
+  ],
+  "sebastian": [
+    {
+      "label": "Рейдовый образ",
+      "src": "assets/sebastian-raid.webp"
+    }
+  ],
+  "evi": [
+    {
+      "label": "Рейдовый образ",
+      "src": "assets/evi-raid.webp"
+    }
+  ]
+}

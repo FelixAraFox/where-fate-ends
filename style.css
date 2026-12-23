@@ -60,18 +60,16 @@
 .update-empty{padding:18px}
 @media(max-width:640px){.updates-section{margin-top:25px;margin-bottom:86px}.update-row{grid-template-columns:36px minmax(0,1fr) auto;gap:10px;padding:14px 12px}.update-icon{width:36px;height:36px;font-size:20px}.update-copy strong{font-size:15px}.update-row time{font-size:12px}.update-open{display:none}.updates-section .section-title{align-items:flex-start}}
 
-/* Optional chapter index, closed initially. */
-.reader-contents{border:1px solid var(--line);border-radius:14px;background:#1f1b18;margin:0 0 22px;overflow:hidden}
-.reader-contents summary,.arc-group summary{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:17px 19px;cursor:pointer;list-style:none}
-.reader-contents summary::-webkit-details-marker,.arc-group summary::-webkit-details-marker{display:none}
-.reader-contents>summary{font-size:17px;font-weight:600;color:#f2e7d9}
-.reader-contents summary::before{content:"＋";color:#d39a67;font-weight:500;margin-right:8px;flex-shrink:0}
-.reader-contents[open]>summary::before,.arc-group[open]>summary::before{content:"−"}
-.reader-contents summary>span:first-child,.arc-group summary>strong{flex:1}
-.contents-hint{color:#d39a67;font-size:13px;font-weight:400}.reader-contents[open] .contents-hint{display:none}
-.reader-contents .contents-inner{padding:0 15px 15px}
-.arc-group{border-top:1px solid var(--line)}.arc-group summary{padding:15px 8px;font-size:15px}
-.arc-chapters{display:grid;gap:6px;padding:0 9px 10px}.arc-chapters a{padding:10px 12px;border:1px solid #48392e;border-radius:8px;background:#241d19;color:var(--text);font-size:15px;line-height:1.35}.arc-chapters a:hover{border-color:#b47c50;background:#30251e}
+/* One two-way chapter view selector; no expandable nested menus. */
+.chapter-toolbar{justify-content:flex-start;gap:12px}
+.chapter-views{display:inline-flex;flex:none;gap:3px;padding:4px;background:#1f1b18;border:1px solid var(--line);border-radius:10px}
+.chapter-views button{min-height:40px;padding:7px 15px;border:1px solid transparent;border-radius:7px;background:transparent;color:var(--muted);font-size:14px;font-weight:650;white-space:nowrap}
+.chapter-views button[aria-pressed="true"]{color:#282320;background:#e4ccb8;border-color:#e4ccb8}
+.chapter-views button[aria-pressed="false"]:hover{color:var(--text);background:#342c26}
+.chapter-count{margin-left:auto}
+.chapter-arc+ .chapter-arc{margin-top:20px}
+.chapter-arc h2{color:#e4ccb8;font-size:19px;margin:6px 0 10px;padding:2px 0 8px;border-bottom:1px solid var(--line)}
+@media(max-width:640px){.chapter-toolbar{gap:9px}.chapter-views{flex:1}.chapter-views button{flex:1;padding:7px 12px}.chapter-count{margin-left:auto;white-space:nowrap}}
 
 /* Character collections keep the primary portrait, with alternate approved outfits in a dedicated view. */
 a.gallery-item{display:block;color:var(--text);text-decoration:none}.outfit-link{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:12px;padding-top:10px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}

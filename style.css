@@ -29,7 +29,7 @@
 .brand-mark{width:44px;height:44px;object-fit:contain;flex-shrink:0}
 .sidebar-signature{width:165px;height:auto;object-fit:contain;margin:0 0 8px}
 .hero.hero-cover{min-height:clamp(440px,65vh,680px);background:#151314;border-radius:20px;align-items:center}
-.hero.hero-cover::before{inset:0;background:url('assets/vulpelume-hero.webp') center center / cover no-repeat;opacity:1;mask-image:none}
+.hero.hero-cover::before{inset:0;background:url('assets/vulpelume-hero.webp?v=20261223-2310') center center / cover no-repeat;opacity:1;mask-image:none}
 .hero.hero-cover::after{inset:0;background:linear-gradient(90deg,rgba(13,11,11,.83),rgba(17,14,13,.67) 37%,rgba(17,14,13,.21) 68%,rgba(17,14,13,.02)),linear-gradient(0deg,#100f1044,transparent 30%);z-index:-1}
 .hero.hero-cover .hero-content{width:min(710px,76%);padding:clamp(28px,5vw,64px)}
 .hero-logo{width:clamp(160px,24vw,260px);height:auto;max-height:105px;object-fit:contain;object-position:left center;margin-bottom:24px}

@@ -24,3 +24,23 @@
 .brand{font-size:19px;letter-spacing:.35px;line-height:1.13}.brand svg{flex-shrink:0}.brand small{letter-spacing:1.25px}.hero h1{font-size:clamp(38px,5.3vw,67px);line-height:1.05;letter-spacing:.6px}
 @media(max-width:900px){.brand{font-size:15px}.brand small{font-size:9px;letter-spacing:.4px}}
 @media(max-width:640px){.hero h1{font-size:clamp(33px,8.5vw,47px);letter-spacing:0}.mobile-brand{font-size:clamp(15px,4vw,20px);letter-spacing:.2px}}
+
+/* Vulpelume / spoiler-free title page */
+.brand-mark{width:44px;height:44px;object-fit:contain;flex-shrink:0}
+.sidebar-signature{width:165px;height:auto;object-fit:contain;margin:0 0 8px}
+.hero.hero-cover{min-height:clamp(440px,65vh,680px);background:#151314;border-radius:20px;align-items:center}
+.hero.hero-cover::before{inset:0;background:url('assets/vulpelume-hero.webp') center center / cover no-repeat;opacity:1;mask-image:none}
+.hero.hero-cover::after{inset:0;background:linear-gradient(90deg,rgba(13,11,11,.83),rgba(17,14,13,.67) 37%,rgba(17,14,13,.21) 68%,rgba(17,14,13,.02)),linear-gradient(0deg,#100f1044,transparent 30%);z-index:-1}
+.hero.hero-cover .hero-content{width:min(710px,76%);padding:clamp(28px,5vw,64px)}
+.hero-logo{width:clamp(160px,24vw,260px);height:auto;max-height:105px;object-fit:contain;object-position:left center;margin-bottom:24px}
+.hero.hero-cover h1{font-size:clamp(42px,5.6vw,82px);letter-spacing:-.7px;line-height:1.04;margin:10px 0 20px}
+.hero.hero-cover p{max-width:490px;color:#dfd1c4}
+.entry-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.entry-card{display:block;border:1px solid var(--line);border-radius:14px;padding:24px;background:#1f1b18;transition:background .15s,border .15s}
+.entry-card:hover{background:#2c231e;border-color:#b47c50}
+.entry-card h3{margin:4px 0 8px;font:26px Georgia,serif;color:#f3e5d6}
+.entry-card p{font-size:14px;color:var(--muted)}
+.entry-number{font-size:12px;letter-spacing:2px;color:#d39a67}
+.rights-note{text-align:center;font:12px/1.5 system-ui,sans-serif!important;opacity:.72;margin:22px 0 8px!important;letter-spacing:.25px}
+@media(max-width:900px){.hero.hero-cover .hero-content{width:85%}.entry-grid{gap:10px}.entry-card{padding:18px}}
+@media(max-width:640px){.mobile-brand{display:flex;gap:8px;align-items:center;line-height:1.1}.mobile-brand img{flex:none;object-fit:contain}.hero.hero-cover{min-height:570px;align-items:flex-end}.hero.hero-cover::before{background-position:66% top;background-size:auto 78%}.hero.hero-cover::after{background:linear-gradient(0deg,#151314 2%,#151314ed 30%,#171411a3 52%,#1714110b 100%)}.hero.hero-cover .hero-content{width:100%;padding:110px 22px 24px}.hero-logo{width:178px;max-height:80px;margin-bottom:16px}.hero.hero-cover h1{font-size:clamp(36px,10vw,50px);letter-spacing:-.4px;margin:9px 0 14px}.entry-grid{grid-template-columns:1fr;gap:10px}.entry-card{padding:16px 18px}.entry-card h3{font-size:22px}.entry-card p{font-size:14px}}

@@ -23,6 +23,11 @@
           "label": "Рейдовый образ",
           "src": "assets/sebastian-raid.webp",
           "revealChapter": 19
+        },
+        {
+          "label": "После рейда",
+          "src": "assets/sebastian-postraid.webp",
+          "revealChapter": 26
         }
       ],
       "snapshots": [
@@ -905,6 +910,11 @@
           "label": "Рейдовый образ",
           "src": "assets/felix-raid.webp",
           "revealChapter": 19
+        },
+        {
+          "label": "После рейда",
+          "src": "assets/felix-postraid.webp",
+          "revealChapter": 26
         }
       ],
       "snapshots": [
@@ -1370,6 +1380,11 @@
           "label": "Рейдовый образ",
           "src": "assets/evi-raid.webp",
           "revealChapter": 19
+        },
+        {
+          "label": "После рейда",
+          "src": "assets/evi-postraid.webp",
+          "revealChapter": 26
         }
       ],
       "snapshots": [
@@ -1650,6 +1665,11 @@
           "label": "Рейдовый образ",
           "src": "assets/kael-raid.webp",
           "revealChapter": 19
+        },
+        {
+          "label": "После рейда",
+          "src": "assets/kael-postraid.webp",
+          "revealChapter": 26
         }
       ],
       "snapshots": [

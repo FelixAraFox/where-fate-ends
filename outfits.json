@@ -3,24 +3,40 @@
     {
       "label": "Рейдовый образ",
       "src": "assets/kael-raid.webp"
+    },
+    {
+      "label": "После рейда",
+      "src": "assets/kael-postraid.webp"
     }
   ],
   "felix": [
     {
       "label": "Рейдовый образ",
       "src": "assets/felix-raid.webp"
+    },
+    {
+      "label": "После рейда",
+      "src": "assets/felix-postraid.webp"
     }
   ],
   "sebastian": [
     {
       "label": "Рейдовый образ",
       "src": "assets/sebastian-raid.webp"
+    },
+    {
+      "label": "После рейда",
+      "src": "assets/sebastian-postraid.webp"
     }
   ],
   "evi": [
     {
       "label": "Рейдовый образ",
       "src": "assets/evi-raid.webp"
+    },
+    {
+      "label": "После рейда",
+      "src": "assets/evi-postraid.webp"
     }
   ]
 }

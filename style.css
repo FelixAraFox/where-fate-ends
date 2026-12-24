@@ -112,3 +112,28 @@ a.gallery-item{display:block;color:var(--text);text-decoration:none}.outfit-link
   .reader .chapter-label{margin-bottom:9px}
   .reader p{line-height:1.55;margin-bottom:.65em}
 }
+
+/* Exact approved system paragraphs are grouped visually, without changing text. */
+.reader-wrap{--system-bg:#22201e;--system-bg-end:#191715;--system-ink:#eadfd3;--system-accent:#e0b286;--system-line:#6b4c36;--system-divider:#56413670}
+.reader-wrap.light{--system-bg:#ececf0;--system-bg-end:#e9e9ee;--system-ink:#302a26;--system-accent:#855127;--system-line:#c39976;--system-divider:#cbb59e88}
+.reader-wrap.sepia{--system-bg:#e1d3b9;--system-bg-end:#dacbad;--system-ink:#3b3028;--system-accent:#83502c;--system-line:#ad855a;--system-divider:#bba47c88}
+.reader #prose .system-panel{max-width:640px;margin:1.04em auto;padding:10px 17px;border:1px solid var(--system-line);border-left:3px solid var(--system-accent);border-radius:8px;background:linear-gradient(135deg,var(--system-bg),var(--system-bg-end));color:var(--system-ink);box-shadow:0 6px 16px #00000014;min-width:0;break-inside:avoid}
+.reader #prose .system-panel .system-row{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:max(14px,calc(var(--reader-size)*.9));font-variant-numeric:tabular-nums;line-height:1.4;margin:0;padding:5px 0;white-space:pre-wrap;overflow-wrap:anywhere;letter-spacing:0;border-top:1px solid var(--system-divider)}
+.reader #prose .system-panel .system-row:first-child{border-top:0}
+.reader #prose .system-panel .system-heading{font-weight:690;color:var(--system-accent);letter-spacing:.035em}
+.reader #prose .system-awakening .system-heading:first-child,.reader #prose .system-condition .system-heading:first-child,.reader #prose .system-reward .system-heading:first-child{font-size:max(13px,calc(var(--reader-size)*.8));letter-spacing:.06em}
+.reader #prose .system-panel.system-notice{max-width:610px;padding:8px 13px;border-left-width:3px}
+.reader #prose .system-notice .system-row{padding:1px 0;color:var(--system-accent);font-weight:580}
+.reader #prose .system-panel+.system-panel{margin-top:-.5em}
+@media(max-width:900px){
+ .reader #prose .system-panel{margin:.75em 0;padding:8px 11px;border-radius:7px;box-shadow:none}
+ .reader #prose .system-panel .system-row{padding:4px 0}
+ .reader #prose .system-panel.system-notice{padding:8px 10px}
+ .reader #prose .system-notice .system-row{padding:1px 0}
+ .reader #prose .system-panel+.system-panel{margin-top:-.35em}
+}
+
+/* Ability activation only: subdued sage-gold accent, same legible panel rhythm. */
+.reader #prose .system-panel.system-activation{--system-bg:#222720;--system-bg-end:#191d18;--system-ink:#e0e6dc;--system-accent:#bacb9e;--system-line:#667451;--system-divider:#59654a77;border-left-style:double;border-left-width:5px}
+.reader-wrap.light #prose .system-panel.system-activation{--system-bg:#e9eee4;--system-bg-end:#e4e9df;--system-ink:#273325;--system-accent:#4a633a;--system-line:#9ba88f;--system-divider:#aab8a288}
+.reader-wrap.sepia #prose .system-panel.system-activation{--system-bg:#dedbc1;--system-bg-end:#d6d4b8;--system-ink:#333528;--system-accent:#53613b;--system-line:#8d9270;--system-divider:#a9aa8877}

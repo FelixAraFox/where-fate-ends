@@ -104,3 +104,11 @@ a.gallery-item{display:block;color:var(--text);text-decoration:none}.outfit-link
   body:has(main .reader-wrap,main .manga-reader) .fox-guide.reader-mode .fox-button{width:45px;height:45px}
   body:has(main .reader-wrap,main .manga-reader) .fox-bubble{max-width:calc(100vw - 100px);width:225px}
 }
+
+/* Compact mobile typesetting. Text, system paragraphs and illustrations are unchanged. */
+@media(max-width:900px){
+  .reader{padding:16px max(8px,env(safe-area-inset-right)) 18px max(8px,env(safe-area-inset-left));-webkit-text-size-adjust:100%;text-size-adjust:100%}
+  .reader h1{margin-bottom:18px}
+  .reader .chapter-label{margin-bottom:9px}
+  .reader p{line-height:1.55;margin-bottom:.65em}
+}

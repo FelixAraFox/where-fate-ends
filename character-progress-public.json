@@ -1,0 +1,1778 @@
+{
+  "schemaVersion": 1,
+  "chaptersThrough": 25,
+  "statKeys": [
+    "strength",
+    "agility",
+    "endurance",
+    "intelligence",
+    "perception",
+    "mana"
+  ],
+  "characters": [
+    {
+      "id": "sebastian",
+      "firstRevealChapter": 1,
+      "images": [
+        {
+          "label": "Основной образ",
+          "src": "assets/sebastian.webp",
+          "revealChapter": 1
+        },
+        {
+          "label": "Рейдовый образ",
+          "src": "assets/sebastian-raid.webp",
+          "revealChapter": 19
+        }
+      ],
+      "snapshots": [
+        {
+          "name": "Себастьян",
+          "rank": "F?",
+          "rankAsOfChapter": 1,
+          "total": null,
+          "stats": {
+            "strength": null,
+            "agility": null,
+            "endurance": null,
+            "intelligence": null,
+            "perception": null,
+            "mana": null
+          },
+          "statsAsOfChapter": null,
+          "mpMax": null,
+          "freePoints": null,
+          "role": "Пробуждённый",
+          "element": null,
+          "className": null,
+          "notes": [
+            "При пробуждении Система указала ранг F?; значения характеристик пока не показаны."
+          ],
+          "skills": [],
+          "equipment": [],
+          "revealChapter": 1
+        },
+        {
+          "name": "Себастьян",
+          "rank": "F?",
+          "rankAsOfChapter": 1,
+          "total": null,
+          "stats": {
+            "strength": null,
+            "agility": null,
+            "endurance": null,
+            "intelligence": null,
+            "perception": null,
+            "mana": null
+          },
+          "statsAsOfChapter": null,
+          "mpMax": null,
+          "freePoints": null,
+          "role": "Сборщик ресурсов гильдии «Отбросы»",
+          "element": null,
+          "className": null,
+          "notes": [
+            "При пробуждении Система указала ранг F?; значения характеристик пока не показаны."
+          ],
+          "skills": [],
+          "equipment": [
+            {
+              "name": "Сумка для ресурсов",
+              "revealChapter": 2,
+              "description": "Использует для добычи кристаллов и других ресурсов."
+            }
+          ],
+          "revealChapter": 2
+        },
+        {
+          "name": "Себастьян",
+          "rank": "F",
+          "rankAsOfChapter": 3,
+          "total": 60,
+          "stats": {
+            "strength": 10,
+            "agility": 10,
+            "endurance": 10,
+            "intelligence": 10,
+            "perception": 10,
+            "mana": 10
+          },
+          "statsAsOfChapter": 3,
+          "mpMax": 30,
+          "freePoints": null,
+          "role": "Сборщик ресурсов гильдии «Отбросы»",
+          "element": null,
+          "className": null,
+          "notes": [
+            "Сумка с добычей и инструментом оставлена в пещере."
+          ],
+          "skills": [
+            {
+              "name": "Парадокс удачи",
+              "revealChapter": 3,
+              "type": "Пассивная",
+              "description": "В худших обстоятельствах обеспечивает лучший возможный исход, но не гарантирует безопасность или отсутствие травм."
+            }
+          ],
+          "equipment": [],
+          "revealChapter": 3
+        },
+        {
+          "name": "Себастьян",
+          "rank": "F",
+          "rankAsOfChapter": 3,
+          "total": 60,
+          "stats": {
+            "strength": 10,
+            "agility": 10,
+            "endurance": 10,
+            "intelligence": 10,
+            "perception": 10,
+            "mana": 10
+          },
+          "statsAsOfChapter": 3,
+          "mpMax": 30,
+          "freePoints": null,
+          "role": "Сборщик ресурсов гильдии «Отбросы»",
+          "element": null,
+          "className": null,
+          "notes": [],
+          "skills": [
+            {
+              "name": "Парадокс удачи",
+              "revealChapter": 3,
+              "type": "Пассивная",
+              "description": "В худших обстоятельствах обеспечивает лучший возможный исход, но не гарантирует безопасность или отсутствие травм."
+            }
+          ],
+          "equipment": [
+            {
+              "name": "Сумка для ресурсов",
+              "revealChapter": 5,
+              "description": "Использует для сбора кристаллов."
+            }
+          ],
+          "revealChapter": 5
+        },
+        {
+          "name": "Себастьян",
+          "rank": "F",
+          "rankAsOfChapter": 3,
+          "total": 60,
+          "stats": {
+            "strength": 10,
+            "agility": 10,
+            "endurance": 10,
+            "intelligence": 10,
+            "perception": 10,
+            "mana": 10
+          },
+          "statsAsOfChapter": 3,
+          "mpMax": 30,
+          "freePoints": 5,
+          "role": "Сборщик ресурсов гильдии «Отбросы»",
+          "element": null,
+          "className": null,
+          "notes": [
+            "Система разблокировала дополнительное развитие характеристик. Доступны 5 свободных очков, причина скрытого условия не раскрыта."
+          ],
+          "skills": [
+            {
+              "name": "Парадокс удачи",
+              "revealChapter": 3,
+              "type": "Пассивная",
+              "description": "В худших обстоятельствах обеспечивает лучший возможный исход, но не гарантирует безопасность или отсутствие травм."
+            }
+          ],
+          "equipment": [
+            {
+              "name": "Сумка для ресурсов",
+              "revealChapter": 5,
+              "description": "Использует для сбора кристаллов."
+            }
+          ],
+          "revealChapter": 6
+        },
+        {
+          "name": "Себастьян",
+          "rank": "F",
+          "rankAsOfChapter": 3,
+          "total": 60,
+          "stats": {
+            "strength": 10,
+            "agility": 10,
+            "endurance": 10,
+            "intelligence": 10,
+            "perception": 10,
+            "mana": 10
+          },
+          "statsAsOfChapter": 3,
+          "mpMax": 30,
+          "freePoints": 5,
+          "role": "Сборщик ресурсов гильдии «Отбросы»",
+          "element": null,
+          "className": null,
+          "notes": [
+            "5 свободных очков пока не распределены."
+          ],
+          "skills": [
+            {
+              "name": "Парадокс удачи",
+              "revealChapter": 3,
+              "type": "Пассивная",
+              "description": "В худших обстоятельствах обеспечивает лучший возможный исход, но не гарантирует безопасность или отсутствие травм."
+            }
+          ],
+          "equipment": [
+            {
+              "name": "Сумка для ресурсов",
+              "revealChapter": 5,
+              "description": "Использует для сбора кристаллов."
+            },
+            {
+              "name": "Кинжал",
+              "revealChapter": 7,
+              "description": "Небольшой клинок в простых ножнах, для самообороны."
+            },
+            {
+              "name": "Инструмент добычи",
+              "revealChapter": 7,
+              "description": "Использует для извлечения ресурсов."
+            }
+          ],
+          "revealChapter": 7
+        },
+        {
+          "name": "Себастьян",
+          "rank": "F",
+          "rankAsOfChapter": 3,
+          "total": 65,
+          "stats": {
+            "strength": 15,
+            "agility": 10,
+            "endurance": 10,
+            "intelligence": 10,
+            "perception": 10,
+            "mana": 10
+          },
+          "statsAsOfChapter": 8,
+          "mpMax": 30,
+          "freePoints": 0,
+          "role": "Сборщик ресурсов гильдии «Отбросы»",
+          "element": null,
+          "className": null,
+          "notes": [
+            "Все 5 свободных очков вложены в Силу. Остальные характеристики не изменились."
+          ],
+          "skills": [
+            {
+              "name": "Парадокс удачи",
+              "revealChapter": 3,
+              "type": "Пассивная",
+              "description": "В худших обстоятельствах обеспечивает лучший возможный исход, но не гарантирует безопасность или отсутствие травм."
+            }
+          ],
+          "equipment": [
+            {
+              "name": "Сумка для ресурсов",
+              "revealChapter": 5,
+              "description": "Использует для сбора кристаллов."
+            },
+            {
+              "name": "Кинжал",
+              "revealChapter": 7,
+              "description": "Небольшой клинок в простых ножнах, для самообороны."
+            },
+            {
+              "name": "Инструмент добычи",
+              "revealChapter": 7,
+              "description": "Использует для извлечения ресурсов."
+            }
+          ],
+          "revealChapter": 8
+        },
+        {
+          "name": "Себастьян",
+          "rank": "F",
+          "rankAsOfChapter": 3,
+          "total": 69,
+          "stats": {
+            "strength": 15,
+            "agility": 12,
+            "endurance": 12,
+            "intelligence": 10,
+            "perception": 10,
+            "mana": 10
+          },
+          "statsAsOfChapter": 9,
+          "mpMax": 30,
+          "freePoints": 0,
+          "role": "Сборщик ресурсов гильдии «Отбросы»",
+          "element": null,
+          "className": null,
+          "notes": [
+            "После лесного рейда Ловкость и Выносливость естественно выросли на 2 очка каждая."
+          ],
+          "skills": [
+            {
+              "name": "Парадокс удачи",
+              "revealChapter": 3,
+              "type": "Пассивная",
+              "description": "В худших обстоятельствах обеспечивает лучший возможный исход, но не гарантирует безопасность или отсутствие травм."
+            }
+          ],
+          "equipment": [
+            {
+              "name": "Сумка для ресурсов",
+              "revealChapter": 5,
+              "description": "Использует для сбора кристаллов."
+            },
+            {
+              "name": "Кинжал",
+              "revealChapter": 7,
+              "description": "Небольшой клинок в простых ножнах, для самообороны."
+            },
+            {
+              "name": "Инструмент добычи",
+              "revealChapter": 7,
+              "description": "Использует для извлечения ресурсов."
+            }
+          ],
+          "revealChapter": 9
+        },
+        {
+          "name": "Себастьян",
+          "rank": "F",
+          "rankAsOfChapter": 3,
+          "total": 69,
+          "stats": {
+            "strength": 15,
+            "agility": 12,
+            "endurance": 12,
+            "intelligence": 10,
+            "perception": 10,
+            "mana": 10
+          },
+          "statsAsOfChapter": 9,
+          "mpMax": 30,
+          "freePoints": 0,
+          "role": "Сборщик ресурсов; покинул «Отбросы»",
+          "element": null,
+          "className": null,
+          "notes": [
+            "После лесного рейда Ловкость и Выносливость естественно выросли на 2 очка каждая."
+          ],
+          "skills": [
+            {
+              "name": "Парадокс удачи",
+              "revealChapter": 3,
+              "type": "Пассивная",
+              "description": "В худших обстоятельствах обеспечивает лучший возможный исход, но не гарантирует безопасность или отсутствие травм."
+            }
+          ],
+          "equipment": [
+            {
+              "name": "Сумка для ресурсов",
+              "revealChapter": 5,
+              "description": "Использует для сбора кристаллов."
+            },
+            {
+              "name": "Кинжал",
+              "revealChapter": 7,
+              "description": "Небольшой клинок в простых ножнах, для самообороны."
+            },
+            {
+              "name": "Инструмент добычи",
+              "revealChapter": 7,
+              "description": "Использует для извлечения ресурсов."
+            }
+          ],
+          "revealChapter": 10
+        },
+        {
+          "name": "Себастьян",
+          "rank": "F",
+          "rankAsOfChapter": 3,
+          "total": 69,
+          "stats": {
+            "strength": 15,
+            "agility": 12,
+            "endurance": 12,
+            "intelligence": 10,
+            "perception": 10,
+            "mana": 10
+          },
+          "statsAsOfChapter": 9,
+          "mpMax": 30,
+          "freePoints": 0,
+          "role": "Кандидат во вспомогательный состав «Стального рубежа»",
+          "element": null,
+          "className": null,
+          "notes": [
+            "Приступил к занятиям с мечом; последние точные характеристики зафиксированы после лесного рейда."
+          ],
+          "skills": [
+            {
+              "name": "Парадокс удачи",
+              "revealChapter": 3,
+              "type": "Пассивная",
+              "description": "В худших обстоятельствах обеспечивает лучший возможный исход, но не гарантирует безопасность или отсутствие травм."
+            }
+          ],
+          "equipment": [
+            {
+              "name": "Сумка",
+              "revealChapter": 12,
+              "description": "Сумка с личными вещами и документами."
+            },
+            {
+              "name": "Деревянный меч",
+              "revealChapter": 12,
+              "description": "Тренировочное оружие на площадке гильдии."
+            }
+          ],
+          "revealChapter": 12
+        },
+        {
+          "name": "Себастьян",
+          "rank": "F",
+          "rankAsOfChapter": 13,
+          "total": 85,
+          "stats": {
+            "strength": 19,
+            "agility": 17,
+            "endurance": 18,
+            "intelligence": 10,
+            "perception": 11,
+            "mana": 10
+          },
+          "statsAsOfChapter": 13,
+          "mpMax": 30,
+          "freePoints": 0,
+          "role": "Кандидат во вспомогательный состав «Стального рубежа»",
+          "element": null,
+          "className": null,
+          "notes": [
+            "Семь дней тренировок дали 16 очков характеристик естественным путём."
+          ],
+          "skills": [
+            {
+              "name": "Парадокс удачи",
+              "revealChapter": 3,
+              "type": "Пассивная",
+              "description": "В худших обстоятельствах обеспечивает лучший возможный исход, но не гарантирует безопасность или отсутствие травм."
+            }
+          ],
+          "equipment": [
+            {
+              "name": "Сумка",
+              "revealChapter": 12,
+              "description": "Сумка с личными вещами и документами."
+            },
+            {
+              "name": "Деревянный меч",
+              "revealChapter": 12,
+              "description": "Тренировочное оружие на площадке гильдии."
+            }
+          ],
+          "revealChapter": 13
+        },
+        {
+          "name": "Себастьян",
+          "rank": "F",
+          "rankAsOfChapter": 13,
+          "total": 85,
+          "stats": {
+            "strength": 19,
+            "agility": 17,
+            "endurance": 18,
+            "intelligence": 10,
+            "perception": 11,
+            "mana": 10
+          },
+          "statsAsOfChapter": 13,
+          "mpMax": 30,
+          "freePoints": 0,
+          "role": "Вспомогательный состав «Стального рубежа», условное зачисление",
+          "element": null,
+          "className": null,
+          "notes": [
+            "Последний точный числовой снимок: после семи дней тренировок. Допуск к рейдам пока не выдан."
+          ],
+          "skills": [
+            {
+              "name": "Парадокс удачи",
+              "revealChapter": 3,
+              "type": "Пассивная",
+              "description": "В худших обстоятельствах обеспечивает лучший возможный исход, но не гарантирует безопасность или отсутствие травм."
+            }
+          ],
+          "equipment": [
+            {
+              "name": "Сумка",
+              "revealChapter": 12,
+              "description": "Сумка с личными вещами и документами."
+            },
+            {
+              "name": "Деревянный меч",
+              "revealChapter": 12,
+              "description": "Тренировочное оружие на площадке гильдии."
+            }
+          ],
+          "revealChapter": 14
+        },
+        {
+          "name": "Себастьян",
+          "rank": "F",
+          "rankAsOfChapter": 13,
+          "total": 85,
+          "stats": {
+            "strength": 19,
+            "agility": 17,
+            "endurance": 18,
+            "intelligence": 10,
+            "perception": 11,
+            "mana": 10
+          },
+          "statsAsOfChapter": 13,
+          "mpMax": 30,
+          "freePoints": 0,
+          "role": "Вспомогательный состав «Стального рубежа», условное зачисление",
+          "element": null,
+          "className": null,
+          "notes": [
+            "Продолжает подготовку вспомогательного состава и упражнения с мечом. Последние точные цифры — после семи дней тренировок."
+          ],
+          "skills": [
+            {
+              "name": "Парадокс удачи",
+              "revealChapter": 3,
+              "type": "Пассивная",
+              "description": "В худших обстоятельствах обеспечивает лучший возможный исход, но не гарантирует безопасность или отсутствие травм."
+            }
+          ],
+          "equipment": [
+            {
+              "name": "Сумка",
+              "revealChapter": 12,
+              "description": "Сумка с личными вещами и документами."
+            },
+            {
+              "name": "Деревянный меч",
+              "revealChapter": 12,
+              "description": "Тренировочное оружие на площадке гильдии."
+            }
+          ],
+          "revealChapter": 16
+        },
+        {
+          "name": "Себастьян Рутингер",
+          "rank": "F",
+          "rankAsOfChapter": 17,
+          "total": 85,
+          "stats": {
+            "strength": 19,
+            "agility": 17,
+            "endurance": 18,
+            "intelligence": 10,
+            "perception": 11,
+            "mana": 10
+          },
+          "statsAsOfChapter": 13,
+          "mpMax": 30,
+          "freePoints": 0,
+          "role": "Вспомогательный состав «Стального рубежа», условное зачисление",
+          "element": null,
+          "className": null,
+          "notes": [
+            "Продолжает подготовку вспомогательного состава и упражнения с мечом. Последние точные цифры — после семи дней тренировок."
+          ],
+          "skills": [
+            {
+              "name": "Парадокс удачи",
+              "revealChapter": 3,
+              "type": "Пассивная",
+              "description": "В худших обстоятельствах обеспечивает лучший возможный исход, но не гарантирует безопасность или отсутствие травм."
+            }
+          ],
+          "equipment": [
+            {
+              "name": "Сумка",
+              "revealChapter": 12,
+              "description": "Сумка с личными вещами и документами."
+            },
+            {
+              "name": "Деревянный меч",
+              "revealChapter": 12,
+              "description": "Тренировочное оружие на площадке гильдии."
+            }
+          ],
+          "revealChapter": 17
+        },
+        {
+          "name": "Себастьян Рутингер",
+          "rank": "F",
+          "rankAsOfChapter": 17,
+          "total": 85,
+          "stats": {
+            "strength": 19,
+            "agility": 17,
+            "endurance": 18,
+            "intelligence": 10,
+            "perception": 11,
+            "mana": 10
+          },
+          "statsAsOfChapter": 13,
+          "mpMax": 30,
+          "freePoints": 0,
+          "role": "Группа обеспечения «Стального рубежа», ограниченный допуск",
+          "element": null,
+          "className": null,
+          "notes": [
+            "Прошёл проверку вспомогательного состава. Последние точные характеристики — после семи дней тренировок."
+          ],
+          "skills": [
+            {
+              "name": "Парадокс удачи",
+              "revealChapter": 3,
+              "type": "Пассивная",
+              "description": "В худших обстоятельствах обеспечивает лучший возможный исход, но не гарантирует безопасность или отсутствие травм."
+            }
+          ],
+          "equipment": [
+            {
+              "name": "Деревянный меч",
+              "revealChapter": 12,
+              "description": "Тренировочное оружие; используется при проверке."
+            },
+            {
+              "name": "Защитные повязки",
+              "revealChapter": 18,
+              "description": "Выданы для тренировочного испытания."
+            }
+          ],
+          "revealChapter": 18
+        },
+        {
+          "name": "Себастьян Рутингер",
+          "rank": "F",
+          "rankAsOfChapter": 17,
+          "total": 85,
+          "stats": {
+            "strength": 19,
+            "agility": 17,
+            "endurance": 18,
+            "intelligence": 10,
+            "perception": 11,
+            "mana": 10
+          },
+          "statsAsOfChapter": 13,
+          "mpMax": 30,
+          "freePoints": 0,
+          "role": "Группа обеспечения «Стального рубежа», ограниченный допуск",
+          "element": null,
+          "className": null,
+          "notes": [
+            "Работает в группе обеспечения большой экспедиции. Последние точные характеристики — после семи дней тренировок."
+          ],
+          "skills": [
+            {
+              "name": "Парадокс удачи",
+              "revealChapter": 3,
+              "type": "Пассивная",
+              "description": "В худших обстоятельствах обеспечивает лучший возможный исход, но не гарантирует безопасность или отсутствие травм."
+            }
+          ],
+          "equipment": [
+            {
+              "name": "Меч",
+              "revealChapter": 19,
+              "description": "Оружие, которое носит в рейде."
+            },
+            {
+              "name": "Сумка для ресурсов",
+              "revealChapter": 19,
+              "description": "Рейдовое снаряжение для работы в обеспечении."
+            }
+          ],
+          "revealChapter": 19
+        },
+        {
+          "name": "Себастьян Рутингер",
+          "rank": "F",
+          "rankAsOfChapter": 23,
+          "total": 112,
+          "stats": {
+            "strength": 26,
+            "agility": 24,
+            "endurance": 26,
+            "intelligence": 10,
+            "perception": 16,
+            "mana": 10
+          },
+          "statsAsOfChapter": 23,
+          "mpMax": 30,
+          "freePoints": 0,
+          "role": "Группа обеспечения «Стального рубежа», ограниченный допуск",
+          "element": null,
+          "className": null,
+          "notes": [
+            "К концу экспедиции общий прирост после тренировочного этапа составил 27 очков; сумма характеристик 112."
+          ],
+          "skills": [
+            {
+              "name": "Парадокс удачи",
+              "revealChapter": 3,
+              "type": "Пассивная",
+              "description": "В худших обстоятельствах обеспечивает лучший возможный исход, но не гарантирует безопасность или отсутствие травм."
+            }
+          ],
+          "equipment": [
+            {
+              "name": "Меч",
+              "revealChapter": 19,
+              "description": "Оружие, которое носит в рейде."
+            },
+            {
+              "name": "Сумка для ресурсов",
+              "revealChapter": 19,
+              "description": "Рейдовое снаряжение для работы в обеспечении."
+            }
+          ],
+          "revealChapter": 23
+        },
+        {
+          "name": "Себастьян Рутингер",
+          "rank": "F",
+          "rankAsOfChapter": 24,
+          "total": 114,
+          "stats": {
+            "strength": 26,
+            "agility": 25,
+            "endurance": 27,
+            "intelligence": 10,
+            "perception": 16,
+            "mana": 10
+          },
+          "statsAsOfChapter": 24,
+          "mpMax": 30,
+          "freePoints": 0,
+          "role": "Группа обеспечения «Стального рубежа», ограниченный допуск",
+          "element": null,
+          "className": null,
+          "notes": [
+            "Трудный бой: Ловкость и Выносливость естественно выросли на 1 очко каждая."
+          ],
+          "skills": [
+            {
+              "name": "Парадокс удачи",
+              "revealChapter": 3,
+              "type": "Пассивная",
+              "description": "В худших обстоятельствах обеспечивает лучший возможный исход, но не гарантирует безопасность или отсутствие травм."
+            }
+          ],
+          "equipment": [
+            {
+              "name": "Меч",
+              "revealChapter": 19,
+              "description": "Оружие, которое носит в рейде."
+            },
+            {
+              "name": "Сумка для ресурсов",
+              "revealChapter": 19,
+              "description": "Рейдовое снаряжение для работы в обеспечении."
+            }
+          ],
+          "revealChapter": 24
+        },
+        {
+          "name": "Себастьян Рутингер",
+          "rank": "E",
+          "rankAsOfChapter": 25,
+          "total": 121,
+          "stats": {
+            "strength": 33,
+            "agility": 25,
+            "endurance": 27,
+            "intelligence": 10,
+            "perception": 16,
+            "mana": 10
+          },
+          "statsAsOfChapter": 25,
+          "mpMax": 30,
+          "freePoints": 0,
+          "role": "Группа обеспечения «Стального рубежа», ограниченный допуск",
+          "element": "Резонанс",
+          "className": "Резонатор",
+          "notes": [
+            "После боя в предыдущей главе сумма характеристик достигла 114. Семь новых свободных очков вложены в Силу (26 → 33)."
+          ],
+          "skills": [
+            {
+              "name": "Парадокс удачи",
+              "revealChapter": 3,
+              "type": "Пассивная",
+              "description": "В худших обстоятельствах обеспечивает лучший возможный исход, но не гарантирует безопасность или отсутствие травм."
+            },
+            {
+              "name": "Второй удар",
+              "revealChapter": 25,
+              "type": "Активная",
+              "description": "После контакта клинка оставляет резонансный заряд: второй импульс запускается в течение 3 секунд, с мощностью 40% исходного удара. Стоит 8 MP, одновременно доступен один заряд; перезарядка 8 секунд."
+            }
+          ],
+          "equipment": [
+            {
+              "name": "Меч",
+              "revealChapter": 19,
+              "description": "Оружие, которое носит в рейде."
+            },
+            {
+              "name": "Сумка для ресурсов",
+              "revealChapter": 19,
+              "description": "Рейдовое снаряжение для работы в обеспечении."
+            }
+          ],
+          "revealChapter": 25
+        }
+      ]
+    },
+    {
+      "id": "felix",
+      "firstRevealChapter": 5,
+      "images": [
+        {
+          "label": "Основной образ",
+          "src": "assets/felix.webp",
+          "revealChapter": 5
+        },
+        {
+          "label": "Рейдовый образ",
+          "src": "assets/felix-raid.webp",
+          "revealChapter": 19
+        }
+      ],
+      "snapshots": [
+        {
+          "name": "Феликс",
+          "rank": "A",
+          "rankAsOfChapter": 5,
+          "total": 552,
+          "stats": {
+            "strength": 64,
+            "agility": 79,
+            "endurance": 73,
+            "intelligence": 103,
+            "perception": 91,
+            "mana": 142
+          },
+          "statsAsOfChapter": 5,
+          "mpMax": 426,
+          "freePoints": null,
+          "role": "Целитель, участник группы «Отбросы»",
+          "element": null,
+          "className": "Целитель",
+          "notes": [],
+          "skills": [
+            {
+              "name": "Длань святого",
+              "revealChapter": 5,
+              "type": "Активная",
+              "description": "Исцеляет чужие раны прикосновением: для лечения нужны контакт и мана. Прерванное лечение сохраняет уже достигнутый результат."
+            },
+            {
+              "name": "Возвышение",
+              "revealChapter": 5,
+              "type": "Активная",
+              "description": "Повышает силу, скорость и выносливость союзников на 50% в течение 5 минут, до 5 целей. Повторное применение обновляет эффект, не складывая его; расход маны зависит от числа целей."
+            }
+          ],
+          "equipment": [
+            {
+              "name": "Светлое пальто",
+              "revealChapter": 5,
+              "description": "Повседневная одежда."
+            }
+          ],
+          "revealChapter": 5
+        },
+        {
+          "name": "Феликс",
+          "rank": "A",
+          "rankAsOfChapter": 5,
+          "total": 552,
+          "stats": {
+            "strength": 64,
+            "agility": 79,
+            "endurance": 73,
+            "intelligence": 103,
+            "perception": 91,
+            "mana": 142
+          },
+          "statsAsOfChapter": 5,
+          "mpMax": 426,
+          "freePoints": null,
+          "role": "Целитель, участник группы «Отбросы»",
+          "element": null,
+          "className": "Целитель",
+          "notes": [],
+          "skills": [
+            {
+              "name": "Длань святого",
+              "revealChapter": 5,
+              "type": "Активная",
+              "description": "Прикосновением лечит чужие раны и может восстановить утраченные конечности, если хватает маны. При нехватке маны лечение частичное; себя не исцеляет, не воскрешает.",
+              "updatedChapter": 9
+            },
+            {
+              "name": "Возвышение",
+              "revealChapter": 5,
+              "type": "Активная",
+              "description": "Повышает силу, скорость и выносливость союзников на 50% в течение 5 минут, до 5 целей. Повторное применение обновляет эффект, не складывая его; расход маны зависит от числа целей."
+            },
+            {
+              "name": "Длань Погибели",
+              "revealChapter": 9,
+              "type": "Активная",
+              "description": "Создаёт управляемые материальные щупальца (до 8, до 15 м), способные атаковать, удерживать и защищать. При ранении противника может поглощать жизненные ресурсы, восстанавливая здоровье и ману, не обязательно убивая его."
+            },
+            {
+              "name": "Милосердие",
+              "revealChapter": 9,
+              "type": "Пассивная",
+              "description": "Усиливает исцеление тяжёлых повреждений в зависимости от их тяжести; требует дополнительной маны."
+            }
+          ],
+          "equipment": [
+            {
+              "name": "Светлое пальто",
+              "revealChapter": 5,
+              "description": "Повседневная одежда."
+            }
+          ],
+          "revealChapter": 9
+        },
+        {
+          "name": "Феликс",
+          "rank": "A",
+          "rankAsOfChapter": 5,
+          "total": 552,
+          "stats": {
+            "strength": 64,
+            "agility": 79,
+            "endurance": 73,
+            "intelligence": 103,
+            "perception": 91,
+            "mana": 142
+          },
+          "statsAsOfChapter": 5,
+          "mpMax": 426,
+          "freePoints": null,
+          "role": "Целитель; покинул «Отбросы»",
+          "element": null,
+          "className": "Целитель",
+          "notes": [],
+          "skills": [
+            {
+              "name": "Длань святого",
+              "revealChapter": 5,
+              "type": "Активная",
+              "description": "Прикосновением лечит чужие раны и может восстановить утраченные конечности, если хватает маны. При нехватке маны лечение частичное; себя не исцеляет, не воскрешает.",
+              "updatedChapter": 9
+            },
+            {
+              "name": "Возвышение",
+              "revealChapter": 5,
+              "type": "Активная",
+              "description": "Повышает силу, скорость и выносливость союзников на 50% в течение 5 минут, до 5 целей. Повторное применение обновляет эффект, не складывая его; расход маны зависит от числа целей."
+            },
+            {
+              "name": "Длань Погибели",
+              "revealChapter": 9,
+              "type": "Активная",
+              "description": "Создаёт управляемые материальные щупальца (до 8, до 15 м), способные атаковать, удерживать и защищать. При ранении противника может поглощать жизненные ресурсы, восстанавливая здоровье и ману, не обязательно убивая его."
+            },
+            {
+              "name": "Милосердие",
+              "revealChapter": 9,
+              "type": "Пассивная",
+              "description": "Усиливает исцеление тяжёлых повреждений в зависимости от их тяжести; требует дополнительной маны."
+            }
+          ],
+          "equipment": [
+            {
+              "name": "Светлое пальто",
+              "revealChapter": 5,
+              "description": "Повседневная одежда."
+            }
+          ],
+          "revealChapter": 10
+        },
+        {
+          "name": "Феликс",
+          "rank": "A",
+          "rankAsOfChapter": 5,
+          "total": 552,
+          "stats": {
+            "strength": 64,
+            "agility": 79,
+            "endurance": 73,
+            "intelligence": 103,
+            "perception": 91,
+            "mana": 142
+          },
+          "statsAsOfChapter": 5,
+          "mpMax": 426,
+          "freePoints": null,
+          "role": "Целитель, боевой резерв «Стального рубежа»",
+          "element": null,
+          "className": "Целитель",
+          "notes": [],
+          "skills": [
+            {
+              "name": "Длань святого",
+              "revealChapter": 5,
+              "type": "Активная",
+              "description": "Прикосновением лечит чужие раны и может восстановить утраченные конечности, если хватает маны. При нехватке маны лечение частичное; себя не исцеляет, не воскрешает.",
+              "updatedChapter": 9
+            },
+            {
+              "name": "Возвышение",
+              "revealChapter": 5,
+              "type": "Активная",
+              "description": "Повышает силу, скорость и выносливость союзников на 50% в течение 5 минут, до 5 целей. Повторное применение обновляет эффект, не складывая его; расход маны зависит от числа целей."
+            },
+            {
+              "name": "Длань Погибели",
+              "revealChapter": 9,
+              "type": "Активная",
+              "description": "Создаёт управляемые материальные щупальца (до 8, до 15 м), способные атаковать, удерживать и защищать. При ранении противника может поглощать жизненные ресурсы, восстанавливая здоровье и ману, не обязательно убивая его."
+            },
+            {
+              "name": "Милосердие",
+              "revealChapter": 9,
+              "type": "Пассивная",
+              "description": "Усиливает исцеление тяжёлых повреждений в зависимости от их тяжести; требует дополнительной маны."
+            }
+          ],
+          "equipment": [
+            {
+              "name": "Светлое пальто",
+              "revealChapter": 5,
+              "description": "Повседневная одежда."
+            }
+          ],
+          "revealChapter": 15
+        },
+        {
+          "name": "Феликс Гримтэйл",
+          "rank": "A",
+          "rankAsOfChapter": 5,
+          "total": 552,
+          "stats": {
+            "strength": 64,
+            "agility": 79,
+            "endurance": 73,
+            "intelligence": 103,
+            "perception": 91,
+            "mana": 142
+          },
+          "statsAsOfChapter": 5,
+          "mpMax": 426,
+          "freePoints": null,
+          "role": "Целитель, боевое обеспечение и медицинская поддержка",
+          "element": null,
+          "className": "Целитель",
+          "notes": [],
+          "skills": [
+            {
+              "name": "Длань святого",
+              "revealChapter": 5,
+              "type": "Активная",
+              "description": "Прикосновением лечит чужие раны и может восстановить утраченные конечности, если хватает маны. При нехватке маны лечение частичное; себя не исцеляет, не воскрешает.",
+              "updatedChapter": 9
+            },
+            {
+              "name": "Возвышение",
+              "revealChapter": 5,
+              "type": "Активная",
+              "description": "Повышает силу, скорость и выносливость союзников на 50% в течение 5 минут, до 5 целей. Повторное применение обновляет эффект, не складывая его; расход маны зависит от числа целей."
+            },
+            {
+              "name": "Длань Погибели",
+              "revealChapter": 9,
+              "type": "Активная",
+              "description": "Создаёт управляемые материальные щупальца (до 8, до 15 м), способные атаковать, удерживать и защищать. При ранении противника может поглощать жизненные ресурсы, восстанавливая здоровье и ману, не обязательно убивая его."
+            },
+            {
+              "name": "Милосердие",
+              "revealChapter": 9,
+              "type": "Пассивная",
+              "description": "Усиливает исцеление тяжёлых повреждений в зависимости от их тяжести; требует дополнительной маны."
+            }
+          ],
+          "equipment": [
+            {
+              "name": "Светлое пальто",
+              "revealChapter": 5,
+              "description": "Повседневная одежда."
+            }
+          ],
+          "revealChapter": 18
+        },
+        {
+          "name": "Феликс Гримтэйл",
+          "rank": "A",
+          "rankAsOfChapter": 5,
+          "total": 552,
+          "stats": {
+            "strength": 64,
+            "agility": 79,
+            "endurance": 73,
+            "intelligence": 103,
+            "perception": 91,
+            "mana": 142
+          },
+          "statsAsOfChapter": 5,
+          "mpMax": 426,
+          "freePoints": null,
+          "role": "Целитель в рейдовой экспедиции «Стального рубежа»",
+          "element": null,
+          "className": "Целитель",
+          "notes": [],
+          "skills": [
+            {
+              "name": "Длань святого",
+              "revealChapter": 5,
+              "type": "Активная",
+              "description": "Прикосновением лечит чужие раны и может восстановить утраченные конечности, если хватает маны. При нехватке маны лечение частичное; себя не исцеляет, не воскрешает.",
+              "updatedChapter": 9
+            },
+            {
+              "name": "Возвышение",
+              "revealChapter": 5,
+              "type": "Активная",
+              "description": "Повышает силу, скорость и выносливость союзников на 50% в течение 5 минут, до 5 целей. Повторное применение обновляет эффект, не складывая его; расход маны зависит от числа целей."
+            },
+            {
+              "name": "Длань Погибели",
+              "revealChapter": 9,
+              "type": "Активная",
+              "description": "Создаёт управляемые материальные щупальца (до 8, до 15 м), способные атаковать, удерживать и защищать. При ранении противника может поглощать жизненные ресурсы, восстанавливая здоровье и ману, не обязательно убивая его."
+            },
+            {
+              "name": "Милосердие",
+              "revealChapter": 9,
+              "type": "Пассивная",
+              "description": "Усиливает исцеление тяжёлых повреждений в зависимости от их тяжести; требует дополнительной маны."
+            }
+          ],
+          "equipment": [
+            {
+              "name": "Рейдовая одежда",
+              "revealChapter": 19,
+              "description": "Одет для выхода; на рукаве обозначение медицинского подразделения."
+            }
+          ],
+          "revealChapter": 19
+        },
+        {
+          "name": "Феликс Гримтэйл",
+          "rank": "A",
+          "rankAsOfChapter": 5,
+          "total": 552,
+          "stats": {
+            "strength": 64,
+            "agility": 79,
+            "endurance": 73,
+            "intelligence": 103,
+            "perception": 91,
+            "mana": 142
+          },
+          "statsAsOfChapter": 5,
+          "mpMax": 426,
+          "freePoints": null,
+          "role": "Целитель в рейдовой экспедиции «Стального рубежа»",
+          "element": null,
+          "className": "Целитель",
+          "notes": [],
+          "skills": [
+            {
+              "name": "Длань святого",
+              "revealChapter": 5,
+              "type": "Активная",
+              "description": "Прикосновением лечит чужие раны и может восстановить утраченные конечности, если хватает маны. При нехватке маны лечение частичное; себя не исцеляет, не воскрешает.",
+              "updatedChapter": 9
+            },
+            {
+              "name": "Возвышение",
+              "revealChapter": 5,
+              "type": "Активная",
+              "description": "Повышает силу, скорость и выносливость союзников на 50% в течение 5 минут, до 5 целей. Повторное применение обновляет эффект, не складывая его; расход маны зависит от числа целей."
+            },
+            {
+              "name": "Длань Погибели",
+              "revealChapter": 9,
+              "type": "Активная",
+              "description": "Создаёт управляемые материальные щупальца (до 8, до 15 м), способные атаковать, удерживать и защищать. При ранении противника может поглощать жизненные ресурсы, восстанавливая здоровье и ману, не обязательно убивая его."
+            },
+            {
+              "name": "Милосердие",
+              "revealChapter": 9,
+              "type": "Пассивная",
+              "description": "Усиливает исцеление тяжёлых повреждений в зависимости от их тяжести; требует дополнительной маны."
+            },
+            {
+              "name": "Священный покров",
+              "revealChapter": 21,
+              "type": "Активная",
+              "description": "Создаёт один защитный барьер на себе или союзнике до 15 м. Поддержание и удары по барьеру расходуют ману; барьер может быть пробит."
+            }
+          ],
+          "equipment": [
+            {
+              "name": "Рейдовая одежда",
+              "revealChapter": 19,
+              "description": "Одет для выхода; на рукаве обозначение медицинского подразделения."
+            }
+          ],
+          "revealChapter": 21
+        }
+      ]
+    },
+    {
+      "id": "evi",
+      "firstRevealChapter": 12,
+      "images": [
+        {
+          "label": "Основной образ",
+          "src": "assets/evi.webp",
+          "revealChapter": 12
+        },
+        {
+          "label": "Рейдовый образ",
+          "src": "assets/evi-raid.webp",
+          "revealChapter": 19
+        }
+      ],
+      "snapshots": [
+        {
+          "name": "Эвелина Вейр",
+          "rank": null,
+          "rankAsOfChapter": null,
+          "total": null,
+          "stats": {
+            "strength": null,
+            "agility": null,
+            "endurance": null,
+            "intelligence": null,
+            "perception": null,
+            "mana": null
+          },
+          "statsAsOfChapter": null,
+          "mpMax": null,
+          "freePoints": null,
+          "role": "Член гильдии «Стальной рубеж»",
+          "element": null,
+          "className": null,
+          "notes": [
+            "Точный ранг и характеристики ещё не раскрыты."
+          ],
+          "skills": [],
+          "equipment": [
+            {
+              "name": "Тёмно-зелёная мантия",
+              "revealChapter": 12,
+              "description": "Золотистая отделка и застёжка в форме изогнутой змеи поверх практичной тёмной одежды."
+            }
+          ],
+          "revealChapter": 12
+        },
+        {
+          "name": "Эвелина Вейр",
+          "rank": "B",
+          "rankAsOfChapter": 14,
+          "total": 458,
+          "stats": {
+            "strength": 29,
+            "agility": 61,
+            "endurance": 39,
+            "intelligence": 89,
+            "perception": 84,
+            "mana": 156
+          },
+          "statsAsOfChapter": 14,
+          "mpMax": 468,
+          "freePoints": null,
+          "role": "Маг-элементалист «Стального рубежа»",
+          "element": "Вода, лёд, ветер",
+          "className": null,
+          "notes": [],
+          "skills": [
+            {
+              "name": "Водяные лезвия",
+              "revealChapter": 14,
+              "type": "Активная",
+              "description": "Создаёт от 1 до 5 режущих водяных лезвий, каждое можно заранее направить в отдельную цель. Расход 4 MP за лезвие; после запуска траектория фиксирована."
+            },
+            {
+              "name": "Кристальное копьё",
+              "revealChapter": 14,
+              "type": "Активная",
+              "description": "Создаёт одно пробивное ледяное копьё за 20–50 MP; подготовка 2–5 секунд в зависимости от заряда. При прерывании теряется уже вложенная мана, после броска траектория прямая."
+            },
+            {
+              "name": "Воздушный шаг",
+              "revealChapter": 14,
+              "type": "Активная",
+              "description": "Создаёт воздушную опору под стопой до 1 секунды, позволяя делать воздушные прыжки и менять направление. Каждый шаг стоит 5 MP; число шагов ограничено маной и физическими возможностями."
+            },
+            {
+              "name": "Рекурсия маны",
+              "revealChapter": 14,
+              "type": "Пассивная",
+              "description": "Восстанавливает 2 MP/мин в I степени, 20 MP/мин во II при концентрации (вход 5 с, бой прерывает), 100 MP/мин в III (вход 20 с, полная неподвижность и отключение восприятия). Режимы не суммируются; восстановленная мана сохраняется при прерывании."
+            }
+          ],
+          "equipment": [
+            {
+              "name": "Тёмно-зелёная мантия",
+              "revealChapter": 12,
+              "description": "Золотистая отделка и застёжка в форме изогнутой змеи поверх практичной тёмной одежды."
+            }
+          ],
+          "revealChapter": 14
+        },
+        {
+          "name": "Эвелина Вейр",
+          "rank": "B",
+          "rankAsOfChapter": 14,
+          "total": 458,
+          "stats": {
+            "strength": 29,
+            "agility": 61,
+            "endurance": 39,
+            "intelligence": 89,
+            "perception": 84,
+            "mana": 156
+          },
+          "statsAsOfChapter": 14,
+          "mpMax": 468,
+          "freePoints": null,
+          "role": "Маг-элементалист «Стального рубежа», без постоянной команды",
+          "element": "Вода, лёд, ветер",
+          "className": null,
+          "notes": [],
+          "skills": [
+            {
+              "name": "Водяные лезвия",
+              "revealChapter": 14,
+              "type": "Активная",
+              "description": "Создаёт от 1 до 5 режущих водяных лезвий, каждое можно заранее направить в отдельную цель. Расход 4 MP за лезвие; после запуска траектория фиксирована."
+            },
+            {
+              "name": "Кристальное копьё",
+              "revealChapter": 14,
+              "type": "Активная",
+              "description": "Создаёт одно пробивное ледяное копьё за 20–50 MP; подготовка 2–5 секунд в зависимости от заряда. При прерывании теряется уже вложенная мана, после броска траектория прямая."
+            },
+            {
+              "name": "Воздушный шаг",
+              "revealChapter": 14,
+              "type": "Активная",
+              "description": "Создаёт воздушную опору под стопой до 1 секунды, позволяя делать воздушные прыжки и менять направление. Каждый шаг стоит 5 MP; число шагов ограничено маной и физическими возможностями."
+            },
+            {
+              "name": "Рекурсия маны",
+              "revealChapter": 14,
+              "type": "Пассивная",
+              "description": "Восстанавливает 2 MP/мин в I степени, 20 MP/мин во II при концентрации (вход 5 с, бой прерывает), 100 MP/мин в III (вход 20 с, полная неподвижность и отключение восприятия). Режимы не суммируются; восстановленная мана сохраняется при прерывании."
+            }
+          ],
+          "equipment": [
+            {
+              "name": "Тёмно-зелёная мантия",
+              "revealChapter": 12,
+              "description": "Золотистая отделка и застёжка в форме изогнутой змеи поверх практичной тёмной одежды."
+            }
+          ],
+          "revealChapter": 15
+        },
+        {
+          "name": "Эвелина Вейр",
+          "rank": "B",
+          "rankAsOfChapter": 14,
+          "total": 458,
+          "stats": {
+            "strength": 29,
+            "agility": 61,
+            "endurance": 39,
+            "intelligence": 89,
+            "perception": 84,
+            "mana": 156
+          },
+          "statsAsOfChapter": 14,
+          "mpMax": 468,
+          "freePoints": null,
+          "role": "Маг поддержки в рейдовой экспедиции «Стального рубежа»",
+          "element": "Вода, лёд, ветер",
+          "className": null,
+          "notes": [],
+          "skills": [
+            {
+              "name": "Водяные лезвия",
+              "revealChapter": 14,
+              "type": "Активная",
+              "description": "Создаёт от 1 до 5 режущих водяных лезвий, каждое можно заранее направить в отдельную цель. Расход 4 MP за лезвие; после запуска траектория фиксирована."
+            },
+            {
+              "name": "Кристальное копьё",
+              "revealChapter": 14,
+              "type": "Активная",
+              "description": "Создаёт одно пробивное ледяное копьё за 20–50 MP; подготовка 2–5 секунд в зависимости от заряда. При прерывании теряется уже вложенная мана, после броска траектория прямая."
+            },
+            {
+              "name": "Воздушный шаг",
+              "revealChapter": 14,
+              "type": "Активная",
+              "description": "Создаёт воздушную опору под стопой до 1 секунды, позволяя делать воздушные прыжки и менять направление. Каждый шаг стоит 5 MP; число шагов ограничено маной и физическими возможностями."
+            },
+            {
+              "name": "Рекурсия маны",
+              "revealChapter": 14,
+              "type": "Пассивная",
+              "description": "Восстанавливает 2 MP/мин в I степени, 20 MP/мин во II при концентрации (вход 5 с, бой прерывает), 100 MP/мин в III (вход 20 с, полная неподвижность и отключение восприятия). Режимы не суммируются; восстановленная мана сохраняется при прерывании."
+            }
+          ],
+          "equipment": [
+            {
+              "name": "Тёмно-зелёная мантия",
+              "revealChapter": 12,
+              "description": "Золотистая отделка и застёжка в форме изогнутой змеи поверх практичной тёмной одежды."
+            },
+            {
+              "name": "Рейдовая сумка",
+              "revealChapter": 19,
+              "description": "Использует для снаряжения в экспедиции."
+            }
+          ],
+          "revealChapter": 19
+        }
+      ]
+    },
+    {
+      "id": "kael",
+      "firstRevealChapter": 19,
+      "images": [
+        {
+          "label": "Основной образ",
+          "src": "assets/kael.webp",
+          "revealChapter": 19
+        },
+        {
+          "label": "Рейдовый образ",
+          "src": "assets/kael-raid.webp",
+          "revealChapter": 19
+        }
+      ],
+      "snapshots": [
+        {
+          "name": "Кай Арквуд",
+          "rank": null,
+          "rankAsOfChapter": null,
+          "total": null,
+          "stats": {
+            "strength": null,
+            "agility": null,
+            "endurance": null,
+            "intelligence": null,
+            "perception": null,
+            "mana": null
+          },
+          "statsAsOfChapter": null,
+          "mpMax": null,
+          "freePoints": null,
+          "role": "Лучник-разведчик «Стального рубежа»",
+          "element": null,
+          "className": null,
+          "notes": [
+            "Точный ранг и характеристики ещё не раскрыты."
+          ],
+          "skills": [],
+          "equipment": [
+            {
+              "name": "Лук и колчан",
+              "revealChapter": 19,
+              "description": "Оружие лучника-разведчика."
+            },
+            {
+              "name": "Лёгкая тёмно-серая броня",
+              "revealChapter": 19,
+              "description": "Лёгкая защита во время рейда."
+            },
+            {
+              "name": "Бинты на торсе",
+              "revealChapter": 19,
+              "description": "Под бронёй аккуратно наложенные бинты, охватывающие торс."
+            }
+          ],
+          "revealChapter": 19
+        },
+        {
+          "name": "Каэль Арквуд",
+          "rank": "B",
+          "rankAsOfChapter": 22,
+          "total": 455,
+          "stats": {
+            "strength": 52,
+            "agility": 88,
+            "endurance": 62,
+            "intelligence": 74,
+            "perception": 96,
+            "mana": 83
+          },
+          "statsAsOfChapter": 22,
+          "mpMax": 249,
+          "freePoints": null,
+          "role": "Лучник-разведчик «Стального рубежа»",
+          "element": "Тень",
+          "className": null,
+          "notes": [],
+          "skills": [
+            {
+              "name": "Око сумрака",
+              "revealChapter": 22,
+              "type": "Активная",
+              "description": "Наблюдает из неподвижной точки тени до 100 м; 12 MP за активацию и 2 MP за 10 секунд. Требует концентрации, не позволяет видеть сквозь стены."
+            },
+            {
+              "name": "Пронзающая ночь",
+              "revealChapter": 22,
+              "type": "Активная",
+              "description": "Одна теневая стрела разделяется на 5–20 более слабых стрел; расход 20–80 MP (4 MP за дочернюю стрелу). Траектории задаются при разделении, самонаведения нет."
+            },
+            {
+              "name": "Безмолвный след",
+              "revealChapter": 22,
+              "type": "Пассивная",
+              "description": "При осторожном движении приглушает шаги и снижает заметность в тенях, расходуя 1 MP/мин. Бег, резкие движения и открытая атака отключают эффект; это не невидимость."
+            },
+            {
+              "name": "Теневые путы",
+              "revealChapter": 22,
+              "type": "Активная",
+              "description": "Связывает до 3 целей теневыми нитями на дистанции до 25 м. Цена 15 MP за цель и 3 MP/с за цель при поддержании; сильный противник может вырваться."
+            }
+          ],
+          "equipment": [
+            {
+              "name": "Лук и колчан",
+              "revealChapter": 19,
+              "description": "Оружие лучника-разведчика."
+            },
+            {
+              "name": "Лёгкая тёмно-серая броня",
+              "revealChapter": 19,
+              "description": "Лёгкая защита во время рейда."
+            },
+            {
+              "name": "Бинты на торсе",
+              "revealChapter": 19,
+              "description": "Под бронёй аккуратно наложенные бинты, охватывающие торс."
+            }
+          ],
+          "revealChapter": 22
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "chapter": 3,
+      "characterId": "sebastian",
+      "changed": [
+        "stats",
+        "rank",
+        "skills",
+        "equipment"
+      ],
+      "message": "В галерее обновилась карточка персонажа «Себастьян»."
+    },
+    {
+      "chapter": 5,
+      "characterId": "felix",
+      "changed": [
+        "rank",
+        "stats",
+        "skills",
+        "role"
+      ],
+      "message": "В галерее обновилась карточка персонажа «Феликс»."
+    },
+    {
+      "chapter": 6,
+      "characterId": "sebastian",
+      "changed": [
+        "freePoints"
+      ],
+      "message": "В галерее обновилась карточка персонажа «Себастьян»."
+    },
+    {
+      "chapter": 7,
+      "characterId": "sebastian",
+      "changed": [
+        "equipment"
+      ],
+      "message": "В галерее обновилась карточка персонажа «Себастьян»."
+    },
+    {
+      "chapter": 8,
+      "characterId": "sebastian",
+      "changed": [
+        "stats",
+        "freePoints"
+      ],
+      "message": "В галерее обновилась карточка персонажа «Себастьян»."
+    },
+    {
+      "chapter": 9,
+      "characterId": "felix",
+      "changed": [
+        "skills"
+      ],
+      "message": "В галерее обновилась карточка персонажа «Феликс»."
+    },
+    {
+      "chapter": 9,
+      "characterId": "sebastian",
+      "changed": [
+        "stats"
+      ],
+      "message": "В галерее обновилась карточка персонажа «Себастьян»."
+    },
+    {
+      "chapter": 12,
+      "characterId": "sebastian",
+      "changed": [
+        "role",
+        "equipment"
+      ],
+      "message": "В галерее обновилась карточка персонажа «Себастьян»."
+    },
+    {
+      "chapter": 13,
+      "characterId": "sebastian",
+      "changed": [
+        "stats"
+      ],
+      "message": "В галерее обновилась карточка персонажа «Себастьян»."
+    },
+    {
+      "chapter": 14,
+      "characterId": "evi",
+      "changed": [
+        "rank",
+        "stats",
+        "skills",
+        "role"
+      ],
+      "message": "В галерее обновилась карточка персонажа «Эвелина Вейр»."
+    },
+    {
+      "chapter": 14,
+      "characterId": "sebastian",
+      "changed": [
+        "role"
+      ],
+      "message": "В галерее обновилась карточка персонажа «Себастьян»."
+    },
+    {
+      "chapter": 15,
+      "characterId": "felix",
+      "changed": [
+        "role"
+      ],
+      "message": "В галерее обновилась карточка персонажа «Феликс»."
+    },
+    {
+      "chapter": 18,
+      "characterId": "sebastian",
+      "changed": [
+        "equipment",
+        "role"
+      ],
+      "message": "В галерее обновилась карточка персонажа «Себастьян Рутингер»."
+    },
+    {
+      "chapter": 19,
+      "characterId": "evi",
+      "changed": [
+        "role",
+        "equipment"
+      ],
+      "message": "В галерее обновилась карточка персонажа «Эвелина Вейр»."
+    },
+    {
+      "chapter": 19,
+      "characterId": "felix",
+      "changed": [
+        "equipment",
+        "role"
+      ],
+      "message": "В галерее обновилась карточка персонажа «Феликс Гримтэйл»."
+    },
+    {
+      "chapter": 19,
+      "characterId": "sebastian",
+      "changed": [
+        "equipment"
+      ],
+      "message": "В галерее обновилась карточка персонажа «Себастьян Рутингер»."
+    },
+    {
+      "chapter": 21,
+      "characterId": "felix",
+      "changed": [
+        "skills"
+      ],
+      "message": "В галерее обновилась карточка персонажа «Феликс Гримтэйл»."
+    },
+    {
+      "chapter": 22,
+      "characterId": "kael",
+      "changed": [
+        "rank",
+        "stats",
+        "skills"
+      ],
+      "message": "В галерее обновилась карточка персонажа «Каэль Арквуд»."
+    },
+    {
+      "chapter": 23,
+      "characterId": "sebastian",
+      "changed": [
+        "stats"
+      ],
+      "message": "В галерее обновилась карточка персонажа «Себастьян Рутингер»."
+    },
+    {
+      "chapter": 24,
+      "characterId": "sebastian",
+      "changed": [
+        "stats"
+      ],
+      "message": "В галерее обновилась карточка персонажа «Себастьян Рутингер»."
+    },
+    {
+      "chapter": 25,
+      "characterId": "sebastian",
+      "changed": [
+        "rank",
+        "stats",
+        "freePoints",
+        "skills"
+      ],
+      "message": "В галерее обновилась карточка персонажа «Себастьян Рутингер»."
+    }
+  ]
+}

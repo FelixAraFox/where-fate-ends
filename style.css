@@ -186,3 +186,14 @@ a.gallery-item{display:block;color:var(--text);text-decoration:none}.outfit-link
  .account-lists{margin:10px 0;gap:8px}
  .account-privacy summary{min-height:36px;padding:7px 9px}
 }
+
+
+/* Separate chapter search from credentials; never keep an injected browser login value. */
+.chapter-search-form{display:flex;align-items:center;gap:6px;min-width:200px;max-width:520px;flex:1}
+.chapter-search-form .search{min-width:0;width:100%;max-width:none;flex:1}
+.chapter-search-clear{width:44px;min-height:44px;flex:0 0 44px;border:1px solid #554f49;border-radius:8px;background:#262320;font-size:1.2rem}
+.chapter-search-clear[hidden]{display:none}
+@keyframes chapterSearchAutofill{from{opacity:1}to{opacity:1}}
+.chapter-search-form .search:-webkit-autofill{animation:chapterSearchAutofill .01s}
+.chapter-search-form .search:autofill{animation:chapterSearchAutofill .01s}
+@media(max-width:640px){.chapter-search-form{min-width:100%;max-width:100%}}

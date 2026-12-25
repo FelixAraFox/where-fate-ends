@@ -163,3 +163,26 @@ a.gallery-item{display:block;color:var(--text);text-decoration:none}.outfit-link
 
 /* Optional reader-account staging; no guest navigation gate. */
 .top-actions{display:flex;align-items:center;gap:7px;flex-shrink:0}.profile-button{width:auto;padding:0 10px;font-size:.80rem;min-height:44px}.reader-marks{display:flex;justify-content:flex-end;gap:8px;margin:12px auto;max-width:760px;padding:0 12px}.reader-mark{font-size:.86rem;min-height:42px}.reader-mark[aria-pressed=true]{color:#f2d1af;border-color:#a3734c;background:#38271e}#reader-account-dialog{width:min(92vw,580px);max-height:88vh;overflow:auto}.account-panel{padding:18px}.account-panel label{display:grid;gap:6px;margin:12px 0}.account-panel input[type=email],.account-panel input[type=password]{width:100%;min-height:44px;padding:9px 10px;border:1px solid #584432;border-radius:8px;background:#1a1715;color:#f2e9df}.account-consent{display:flex!important;align-items:start;gap:8px!important}.account-consent input{margin-top:5px}.account-buttons{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}.account-buttons button{min-height:44px}.account-lists{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0}.saved-chapters{display:grid;gap:7px}.saved-chapters a{display:block;min-height:44px;padding:10px;border:1px solid #584432;border-radius:8px;text-decoration:none}.account-delete{margin-top:12px;font-size:.9rem}.account-panel [hidden]{display:none!important}@media(max-width:600px){.top-actions{gap:4px}.profile-button{font-size:.75rem;padding:0 7px;min-height:44px}.mobile-brand{font-size:clamp(12px,3.8vw,16px)!important}.mobile-brand img{width:26px;height:26px}.account-panel{padding:12px}.account-lists{grid-template-columns:1fr}.reader-marks{max-width:100%;padding:0 8px;justify-content:flex-start}.reader-mark{min-height:44px}}
+
+
+/* Compact optional signup on phones; complete disclosure remains in native details. */
+#reader-account-dialog{padding:0;max-height:88vh;max-height:88dvh;overscroll-behavior:contain}
+.account-intro{line-height:1.45;margin:4px 0 7px}
+.account-privacy{margin:4px 0 9px;border:1px solid #584432;border-radius:8px;font-size:.88rem}
+.account-privacy summary{cursor:pointer;padding:7px 10px;color:#e9cfb8;min-height:36px}
+.account-privacy summary:focus-visible{outline:2px solid #fbd1af;outline-offset:2px}
+.account-privacy[open] p{padding:0 10px 10px;line-height:1.45}
+.account-privacy a{text-decoration:underline;text-underline-offset:2px}
+@media(max-width:600px),(max-height:500px){
+ #reader-account-dialog{position:fixed;top:calc(var(--account-view-top,0px) + 8px);bottom:auto;left:0;right:0;margin:0 auto;width:min(calc(100vw - 16px),580px);max-height:calc(100vh - 16px);max-height:calc(100dvh - 16px);max-height:calc(var(--account-view-height,100dvh) - 16px)}
+ .account-panel{padding:10px 12px;font-size:.9rem;line-height:1.4}
+ .account-panel .modal-head{position:sticky;top:0;z-index:2;background:#25221f;padding-bottom:4px}
+ .account-panel .modal-head h2{font-size:1.05rem}
+ .account-panel label{gap:4px;margin:6px 0}
+ .account-panel input[type=email],.account-panel input[type=password]{font-size:16px;min-height:44px;scroll-margin-block:50px 18px}
+ .account-consent{font-size:.84rem;line-height:1.35}
+ .account-buttons{gap:5px;margin:8px 0}
+ .account-buttons button{padding:6px 10px;min-height:44px}
+ .account-lists{margin:10px 0;gap:8px}
+ .account-privacy summary{min-height:36px;padding:7px 9px}
+}

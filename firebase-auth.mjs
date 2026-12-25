@@ -2,7 +2,7 @@
 // This module performs no calls at import; no real backend has been provisioned.
 export function makeFirebaseReaderAuth({auth,api,remote}){
  const emailValue=v=>{const s=String(v??'').trim();if(!s||s.length>254||!s.includes('@'))throw Error('Введите корректную почту');return s};
- const passwordValue=v=>{if(typeof v!=='string'||v.length<12||v.length>128)throw Error('Пароль: минимум 12 символов');return v};
+ const passwordValue=v=>{if(typeof v!=='string'||v.length<8||v.length>128)throw Error('Пароль: минимум 8 символов');return v};
  return {
   async register({email,password,consent=false}){if(!consent)throw Error('Сначала подтвердите согласие с обработкой данных');const result=await api.createUserWithEmailAndPassword(auth,emailValue(email),passwordValue(password));try{await api.sendEmailVerification(result.user);return {requiresVerification:true,emailSent:true}}catch{return {requiresVerification:true,emailSent:false}};},
   async login({email,password}){const result=await api.signInWithEmailAndPassword(auth,emailValue(email),String(password??''));return {uid:result.user.uid,verified:result.user.emailVerified};},

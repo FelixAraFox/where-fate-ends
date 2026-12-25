@@ -26,5 +26,13 @@
     "caption": "Авторская иллюстрация · Персонаж",
     "group": "characters",
     "key": "kael"
+  },
+  {
+    "src": "assets/axel.webp",
+    "title": "Аксель",
+    "caption": "Авторская иллюстрация · Персонаж",
+    "group": "characters",
+    "key": "axel",
+    "hideUntilReveal": true
   }
 ]

@@ -38,5 +38,11 @@
       "label": "После рейда",
       "src": "assets/evi-postraid.webp"
     }
+  ],
+  "axel": [
+    {
+      "label": "Рейдовый образ",
+      "src": "assets/axel-raid.webp"
+    }
   ]
 }

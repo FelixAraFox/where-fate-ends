@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "chaptersThrough": 26,
+  "chaptersThrough": 28,
   "statKeys": [
     "strength",
     "agility",
@@ -1844,6 +1844,56 @@
             }
           ],
           "revealChapter": 26
+        }
+      ]
+    },
+    {
+      "id": "axel",
+      "firstRevealChapter": 28,
+      "images": [
+        {
+          "label": "Основной образ",
+          "src": "assets/axel.webp",
+          "revealChapter": 28
+        },
+        {
+          "label": "Рейдовый образ",
+          "src": "assets/axel-raid.webp",
+          "revealChapter": 28
+        }
+      ],
+      "snapshots": [
+        {
+          "name": "Аксель",
+          "rank": null,
+          "rankAsOfChapter": null,
+          "total": null,
+          "stats": {
+            "strength": null,
+            "agility": null,
+            "endurance": null,
+            "intelligence": null,
+            "perception": null,
+            "mana": null
+          },
+          "statsAsOfChapter": null,
+          "mpMax": null,
+          "freePoints": null,
+          "role": "Боец · предпочитает ближний бой",
+          "element": null,
+          "className": null,
+          "notes": [
+            "Любит соревноваться."
+          ],
+          "skills": [],
+          "equipment": [
+            {
+              "name": "Двуручный топор",
+              "description": "Предпочитает это оружие.",
+              "revealChapter": 28
+            }
+          ],
+          "revealChapter": 28
         }
       ]
     }

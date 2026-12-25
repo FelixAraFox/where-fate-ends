@@ -1,0 +1,2 @@
+// Public web client config. Enabled after exact production rule verification and synthetic smoke tests.
+export const accountConfig=Object.freeze({enabled:true,web:{apiKey:'AIzaSyCZtUB9Cuj2mZED91KH5ZrnnkUWH1bH1O0',authDomain:'vulpelume-readers.firebaseapp.com',projectId:'vulpelume-readers',storageBucket:'vulpelume-readers.firebasestorage.app',messagingSenderId:'58063717438',appId:'1:58063717438:web:829cfa4fb3d40db59a3d6f'},sdkVersion:'13.5.1'});

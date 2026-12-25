@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "chaptersThrough": 28,
+  "chaptersThrough": 30,
   "statKeys": [
     "strength",
     "agility",
@@ -1894,6 +1894,38 @@
             }
           ],
           "revealChapter": 28
+        },
+        {
+          "name": "Аксель",
+          "rank": "A",
+          "rankAsOfChapter": 29,
+          "total": null,
+          "stats": {
+            "strength": null,
+            "agility": null,
+            "endurance": null,
+            "intelligence": null,
+            "perception": null,
+            "mana": null
+          },
+          "statsAsOfChapter": null,
+          "mpMax": null,
+          "freePoints": null,
+          "role": "Боец · предпочитает ближний бой",
+          "element": null,
+          "className": null,
+          "notes": [
+            "Любит соревноваться."
+          ],
+          "skills": [],
+          "equipment": [
+            {
+              "name": "Двуручный топор",
+              "description": "Предпочитает это оружие.",
+              "revealChapter": 28
+            }
+          ],
+          "revealChapter": 29
         }
       ]
     }
@@ -2118,6 +2150,15 @@
         "stats"
       ],
       "message": "В галерее обновилась карточка персонажа «Каэль Арквуд»."
+    },
+    {
+      "chapter": 29,
+      "characterId": "axel",
+      "changed": [
+        "rank"
+      ],
+      "message": "В галерее раскрыта новая информация о персонаже.",
+      "disclosure": true
     }
   ]
 }

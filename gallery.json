@@ -34,5 +34,19 @@
     "group": "characters",
     "key": "axel",
     "hideUntilReveal": true
+  },
+  {
+    "src": "assets/ch39-bar.webp",
+    "title": "Первая победа",
+    "caption": "Иллюстрация · Глава 39",
+    "group": "scenes",
+    "revealChapter": 39
+  },
+  {
+    "src": "assets/ch39-morning.webp",
+    "title": "На следующее утро",
+    "caption": "Иллюстрация · Глава 39",
+    "group": "scenes",
+    "revealChapter": 39
   }
 ]

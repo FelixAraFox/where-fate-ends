@@ -197,3 +197,6 @@ a.gallery-item{display:block;color:var(--text);text-decoration:none}.outfit-link
 .chapter-search-form .search:-webkit-autofill{animation:chapterSearchAutofill .01s}
 .chapter-search-form .search:autofill{animation:chapterSearchAutofill .01s}
 @media(max-width:640px){.chapter-search-form{min-width:100%;max-width:100%}}
+
+/* Chapter-scene illustrations: no crop, same timeline gate as character gallery. */
+.scene-grid .gallery-item.scene{text-align:left;overflow:hidden}.scene-grid .gallery-item.scene img{width:100%;aspect-ratio:3/2;object-fit:contain;object-position:center;background:#201d1b}.scene-grid .gallery-item.scene .card-body{display:block}

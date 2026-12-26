@@ -1,7 +1,7 @@
 // Production adapter requires owner-provisioned Firebase web config and approved Firebase SDK.
 // This file is NOT installed or served by the current reader website.
 import {patchSafe,sanitizeRecord} from './state.mjs';
-export function makeFirebaseReaderRemote({auth,db,firestore,allowedChapter=n=>Number.isInteger(n)&&n>=1&&n<=38}){
+export function makeFirebaseReaderRemote({auth,db,firestore,allowedChapter=n=>Number.isInteger(n)&&n>=1&&n<=39}){
  const {collection,doc,getDocs,runTransaction,serverTimestamp,writeBatch}=firestore;
  function uidCheck(uid){const u=auth.currentUser;if(!u||u.uid!==uid||!u.emailVerified)throw Error('Verified signed-in account required');}
  function col(uid){return collection(db,'readerAccounts',uid,'chapters')}

@@ -1,4 +1,4 @@
-import {accountConfig} from './account-config.mjs';import {createSignupReminders} from './signup-reminder.mjs';import {ReadingState} from './state.mjs';import {makeFirebaseReaderRemote} from './firebase-adapter.mjs';import {makeFirebaseReaderAuth} from './firebase-auth.mjs?v=20261225-reader-account-min8';
+import {accountConfig} from './account-config.mjs';import {createSignupReminders} from './signup-reminder.mjs';import {ReadingState} from './state.mjs';import {makeFirebaseReaderRemote} from './firebase-adapter.mjs?v=20261230-ch40-46-candidate';import {makeFirebaseReaderAuth} from './firebase-auth.mjs?v=20261225-reader-account-min8';
 const $=id=>document.getElementById(id),bridge=window.readerAccountBridge,dialog=$('reader-account-dialog');let sdk=null,state=null,providerPromise=null,flushTimer=null,busy=false,entering=null,restoring=false;
 const authHint='wf_reader_auth_local_v1',legacyHint='wf_reader_auth_session';
 function storedHint(storage,key){try{return window[storage].getItem(key)==='1'}catch{return false}}

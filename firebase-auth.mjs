@@ -13,7 +13,7 @@ export function makeFirebaseReaderAuth({auth,api,remote}){
   async deleteAccount({password,confirmed=false,state}){
    if(!confirmed||!auth.currentUser)throw Error('Подтвердите удаление');const u=auth.currentUser;const credential=api.EmailAuthProvider.credential(u.email,String(password??''));await api.reauthenticateWithCredential(u,credential);
    // Clear all stored reading docs first. If auth deletion fails, surface the actual status.
-   await state?.signOut({discardPending:true});if(u.emailVerified)await remote.deleteReadingData(u.uid);await api.deleteUser(u);return true;
+   if(u.emailVerified&&remote.deleteFeedbackData)await remote.deleteFeedbackData(u.uid);await state?.signOut({discardPending:true});if(u.emailVerified)await remote.deleteReadingData(u.uid);await api.deleteUser(u);return true;
   }
  };
 }

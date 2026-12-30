@@ -200,3 +200,36 @@ a.gallery-item{display:block;color:var(--text);text-decoration:none}.outfit-link
 
 /* Chapter-scene illustrations: no crop, same timeline gate as character gallery. */
 .scene-grid .gallery-item.scene{text-align:left;overflow:hidden}.scene-grid .gallery-item.scene img{width:100%;aspect-ratio:3/2;object-fit:contain;object-position:center;background:#201d1b}.scene-grid .gallery-item.scene .card-body{display:block}
+
+/* Private editorial feedback. No changes to chapter text or theme. */
+.reader-marks{flex-wrap:wrap}
+.feedback-end{display:flex;justify-content:center;margin:10px auto 18px}
+.feedback-float{position:fixed;left:50%;transform:translateX(-50%);bottom:24px;z-index:25;max-width:min(90vw,540px);width:max-content;display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:6px;border:1px solid #6b5340;border-radius:10px;background:#28211d;color:#f5e8dc;box-shadow:0 6px 24px #0009;font-size:.88rem}
+.feedback-float[hidden],.feedback-panel [hidden]{display:none!important}
+.feedback-receipt{padding:10px 14px}
+#prose.feedback-picking p[data-feedback-paragraph]{cursor:pointer;outline:1px dashed #bb8b66;outline-offset:3px;border-radius:3px}
+#prose.feedback-picking p[data-feedback-paragraph]:hover{background:#bd97652a}
+#feedback-dialog,#feedback-owner-dialog{padding:0;width:min(94vw,600px);max-height:88vh;max-height:88dvh;overflow:auto;overscroll-behavior:contain}
+#feedback-owner-dialog{width:min(94vw,880px)}
+.feedback-panel{padding:16px;line-height:1.45}
+.feedback-panel .modal-head{position:sticky;top:0;z-index:1;background:#25221f;padding:5px 0}
+.feedback-panel .modal-head h2{font-size:1.1rem}
+.feedback-panel label{margin:9px 0;gap:5px;font-size:.9rem}
+.feedback-panel textarea,.feedback-panel input[type=text],.feedback-panel select{width:100%;min-height:44px;font:inherit;font-size:16px;background:#1a1715;color:#f3e7dd;border:1px solid #584432;border-radius:7px;padding:8px 10px}
+.feedback-panel textarea{resize:vertical;min-height:66px}
+.feedback-panel blockquote{margin:9px 0;background:#31271f;border-left:3px solid #bb926d;padding:8px 10px;overflow-wrap:anywhere;white-space:pre-wrap;max-height:160px;overflow:auto;font-size:.9rem}
+.feedback-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:9px 0}
+.feedback-actions .button{min-height:44px;padding:8px 12px}
+.feedback-panel :focus-visible{outline:2px solid #fbd1af;outline-offset:2px}
+.feedback-review-card{border:1px solid #54483d;border-radius:10px;padding:12px;margin:12px 0;overflow-wrap:anywhere}
+.feedback-review-card p{white-space:pre-wrap;margin:6px 0}
+.feedback-review-card h3{font-size:1rem}
+.feedback-review-card summary{cursor:pointer;padding:9px 0}
+@media(max-width:900px){.feedback-float{bottom:calc(68px + env(safe-area-inset-bottom));left:8px;transform:none;max-width:calc(100vw - 80px)}}
+@media(max-width:600px),(max-height:500px){
+ #feedback-dialog,#feedback-owner-dialog{width:calc(100vw - 16px);max-height:calc(100dvh - 16px);padding:0}
+ .feedback-panel{padding:10px 12px}
+ .feedback-panel label{margin:7px 0}
+ .reader-marks{justify-content:flex-start}
+ .reader-mark[data-feedback-open]{font-size:.82rem;padding:8px 12px}
+}
